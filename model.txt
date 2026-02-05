@@ -1,0 +1,40 @@
+Kaggle Linked Model Repository
+==============================
+
+This repository is created for publishing a linked model on Kaggle using
+the "Import GitHub Repository" option.
+
+Purpose
+-------
+The primary purpose of this repository is to demonstrate how models
+can be linked directly from a public GitHub repository to Kaggle.
+This helps in faster sharing, versioning, and reproducibility of models
+without uploading files manually.
+
+Contents
+--------
+- model.txt
+  This is a placeholder file representing a machine learning model or
+  model artifact. In real-world scenarios, this repository can contain:
+  - Trained model files (.pkl, .pt, .h5, .joblib)
+  - Model configuration files
+  - Inference scripts
+  - Documentation
+
+Usage on Kaggle
+---------------
+This repository is intended to be imported into Kaggle via:
+Kaggle → Models → New Model → Import GitHub Repository
+
+Once imported, Kaggle creates a linked model that references this
+repository as its source.
+
+Notes
+-----
+- The repository is public to allow Kaggle access.
+- This file is intentionally simple and lightweight.
+- The structure can be extended later for real ML projects.
+
+Status
+------
+Initial placeholder version for Kaggle Linked Model Creator badge.
